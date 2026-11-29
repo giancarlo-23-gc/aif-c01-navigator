@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'aif-navigator-16835c1f939d156249ce';
+const CACHE_VERSION = 'aif-navigator-7fd373e72efe3b232768';
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const CONTENT_CACHE = `${CACHE_VERSION}-content`;
 const BASE_URL = self.registration.scope;
