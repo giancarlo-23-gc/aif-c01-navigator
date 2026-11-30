@@ -1,7 +1,100 @@
 {
   "version": "2026.11.29-aif.1",
-  "generatedAt": "2026-11-29T18:43:42.901Z",
-  "pendingChanges": [],
+  "generatedAt": "2026-11-30T23:26:27.998Z",
+  "pendingChanges": [
+    {
+      "sourceId": "agentcore",
+      "title": "Amazon Bedrock AgentCore",
+      "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html",
+      "tier": "service",
+      "detectedAt": "2026-11-30T23:26:27.182Z",
+      "currentHash": "98dc06eedd2d9ec8c8bf01bb7f119001d27f3ff80ddad8e3ba833f9714be4471",
+      "affectedBlueprintIds": [
+        "aif-d2-021",
+        "aif-d2-130",
+        "aif-d3-011",
+        "aif-d2-m01",
+        "aif-d2-cur-checkpoint-versus-memory",
+        "aif-d2-cur-memory-correction",
+        "aif-d2-cur-strands-runtime-choice",
+        "aif-d2-cur-agentcore-runtime",
+        "aif-d2-cur-agentcore-memory",
+        "aif-d2-cur-agentcore-gateway",
+        "aif-d2-cur-agentcore-identity",
+        "aif-d2-cur-agentcore-observability",
+        "aif-d2-cur-agentcore-code-interpreter",
+        "aif-d2-cur-agentcore-browser",
+        "aif-d2-cur-agentcore-evaluations",
+        "aif-d2-cur-agentcore-modularity",
+        "aif-d2-cur-managed-bedrock-agents",
+        "aif-d2-cur-application-end-to-end-latency",
+        "aif-d2-cur-aws-service-layer-map"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "model-cards",
+      "title": "Amazon SageMaker Model Cards",
+      "url": "https://docs.aws.amazon.com/sagemaker/latest/dg/model-cards.html",
+      "tier": "service",
+      "detectedAt": "2026-11-30T23:26:27.182Z",
+      "currentHash": "412701a2ebe11f59e0212524181bf5d428c5f3a40f9bf8a4b5aeae5f5f743841",
+      "affectedBlueprintIds": [
+        "aif-d4-006",
+        "aif-d4-012",
+        "aif-d4-013",
+        "aif-d5-013",
+        "aif-d1-cur-explanation-fit",
+        "aif-d1-cur-regulated-fit",
+        "aif-d4-cur-model-card-version",
+        "aif-d4-cur-system-card-scope",
+        "aif-d4-cur-appeal-context",
+        "aif-d5-cur-catalog-transform-links"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "model-monitor",
+      "title": "Amazon SageMaker Model Monitor",
+      "url": "https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html",
+      "tier": "service",
+      "detectedAt": "2026-11-30T23:26:27.182Z",
+      "currentHash": "97a12c48e61883032aa88132580db0746cfdc0b65cdc3b08404fe2b9b5650e28",
+      "affectedBlueprintIds": [
+        "aif-d1-110",
+        "aif-d1-111",
+        "aif-d4-006",
+        "aif-d4-012",
+        "aif-d4-o01",
+        "aif-d1-cur-delayed-ground-truth",
+        "aif-d1-cur-data-drift-not-proof",
+        "aif-d1-cur-monitor-eligibility",
+        "aif-d1-cur-monitor-action",
+        "aif-d4-cur-monitor-response",
+        "aif-d4-cur-clarify-phase",
+        "aif-d4-cur-fairness-cycle"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    }
+  ],
   "discoveryChanges": [],
   "approvedChanges": [
     {
