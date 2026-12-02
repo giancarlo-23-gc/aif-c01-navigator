@@ -1,12 +1,64 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **3**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **11**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+
+## AgentCore Identity: vault, escopo e verificação
+
+- Fonte: https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/key-features-and-benefits.html
+- Detectada em: 2026-12-02T08:02:00.353Z
+- Questões afetadas: aif-d5-cur-delegation-patterns, aif-d5-cur-vault-no-prompt, aif-d5-cur-token-integrity, aif-d5-cur-credentials-url
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Permissões de execução e administração de Policy
+
+- Fonte: https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy-permissions.html
+- Detectada em: 2026-12-02T08:02:00.353Z
+- Questões afetadas: aif-d5-cur-gateway-role-separation
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
 ## Amazon Bedrock AgentCore
 
 - Fonte: https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html
 - Detectada em: 2026-11-30T23:26:27.182Z
 - Questões afetadas: aif-d2-021, aif-d2-130, aif-d3-011, aif-d2-m01, aif-d2-cur-checkpoint-versus-memory, aif-d2-cur-memory-correction, aif-d2-cur-strands-runtime-choice, aif-d2-cur-agentcore-runtime, aif-d2-cur-agentcore-memory, aif-d2-cur-agentcore-gateway, aif-d2-cur-agentcore-identity, aif-d2-cur-agentcore-observability, aif-d2-cur-agentcore-code-interpreter, aif-d2-cur-agentcore-browser, aif-d2-cur-agentcore-evaluations, aif-d2-cur-agentcore-modularity, aif-d2-cur-managed-bedrock-agents, aif-d2-cur-application-end-to-end-latency, aif-d2-cur-aws-service-layer-map
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Modelos de cobrança Bedrock
+
+- Fonte: https://aws.amazon.com/bedrock/pricing/
+- Detectada em: 2026-12-02T08:02:00.353Z
+- Questões afetadas: aif-d2-131, aif-d2-132, aif-d2-133, aif-d3-001, aif-d5-002, aif-d5-007, aif-d5-008, aif-d5-013, aif-d5-014, aif-d2-cur-retry-unit-cost-calculation, aif-d2-cur-throughput-output-length, aif-d2-cur-total-application-cost, aif-d2-cur-cost-distribution, aif-d2-cur-benchmark-portability, aif-d2-cur-language-token-budget, aif-d2-cur-provisioned-demand-forecast, aif-d2-cur-provisioned-idle-cost, aif-d2-cur-hypothetical-token-price-calculation, aif-d2-cur-cache-observed-billing, aif-d2-cur-input-output-token-estimate, aif-d2-cur-custom-model-serving-check, aif-d3-cur-quality-cost-constraint, aif-d3-cur-task-routing, aif-d3-cur-customization-cost-calculation, aif-d3-cur-customization-cost-horizon, aif-d3-cur-distillation-economics, aif-d3-cur-distillation-generation-expense
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS IAM
+
+- Fonte: https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html
+- Detectada em: 2026-12-02T08:02:00.353Z
+- Questões afetadas: aif-d5-001, aif-d5-002, aif-d5-003, aif-d5-004, aif-d5-006, aif-d5-m01, aif-d5-cur-authenticated-not-authorized, aif-d5-cur-explicit-deny, aif-d5-cur-authorization-unavailable, aif-d5-cur-key-creator-permissions, aif-d5-cur-private-connectivity-no-permission
 
 Checklist:
 
@@ -33,6 +85,58 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html
 - Detectada em: 2026-11-30T23:26:27.182Z
 - Questões afetadas: aif-d1-110, aif-d1-111, aif-d4-006, aif-d4-012, aif-d4-o01, aif-d1-cur-delayed-ground-truth, aif-d1-cur-data-drift-not-proof, aif-d1-cur-monitor-eligibility, aif-d1-cur-monitor-action, aif-d4-cur-monitor-response, aif-d4-cur-clarify-phase, aif-d4-cur-fairness-cycle
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Disponibilidade regional de modelos Bedrock
+
+- Fonte: https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html
+- Detectada em: 2026-12-02T08:02:00.353Z
+- Questões afetadas: aif-d3-001, aif-d2-cur-bedrock-model-feature-check, aif-d2-cur-regional-model-availability, aif-d2-cur-quota-versus-reserved-capacity, aif-d3-cur-modality-gate
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Prompt caching: elegibilidade, leitura e escrita
+
+- Fonte: https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-caching.html
+- Detectada em: 2026-12-02T08:02:00.353Z
+- Questões afetadas: aif-d2-133, aif-d3-012, aif-d2-cur-cache-observed-billing, aif-d2-cur-cache-expiration, aif-d3-cur-cache-prefix-placement, aif-d3-cur-cache-versus-answer
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Strands Agents: componentes do agente
+
+- Fonte: https://strandsagents.com/docs/user-guide/sdk/agents/
+- Detectada em: 2026-12-02T08:02:00.353Z
+- Questões afetadas: aif-d2-017, aif-d2-019, aif-d2-021, aif-d3-011, aif-d3-022, aif-d2-m01, aif-d2-p01, aif-d2-cur-conversation-advantage, aif-d2-cur-agent-goal-success, aif-d2-cur-parameters-not-context, aif-d2-cur-conversation-reference, aif-d2-cur-agent-plan-execution, aif-d2-cur-agent-tool-feedback, aif-d2-cur-agent-termination, aif-d2-cur-handoff-context, aif-d2-cur-agent-output-contract, aif-d2-cur-checkpoint-versus-memory, aif-d2-cur-context-compression, aif-d2-cur-memory-correction, aif-d2-cur-tool-failure-observation, aif-d2-cur-strands-sdk, aif-d2-cur-strands-model-choice, aif-d2-cur-strands-custom-tools, aif-d2-cur-strands-runtime-choice, aif-d2-cur-aws-service-layer-map, aif-d3-cur-tool-failure-state, aif-d3-cur-conversation-history, aif-d3-cur-context-pruning, aif-d3-cur-summary-state-risk
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Strands Agents: coordenação de agentes
+
+- Fonte: https://strandsagents.com/docs/user-guide/sdk/multi-agent/multi-agent-patterns/
+- Detectada em: 2026-12-02T08:02:00.353Z
+- Questões afetadas: aif-d2-022, aif-d2-023, aif-d2-cur-agent-versus-fixed-automation, aif-d2-cur-parallel-dependent-tools, aif-d2-cur-workflow-autonomy, aif-d2-cur-supervisor-handoff, aif-d2-cur-handoff-context, aif-d2-cur-agent-output-contract, aif-d2-cur-multiagent-complexity, aif-d2-cur-strands-agent-patterns, aif-d3-cur-fixed-flow-versus-agent, aif-d3-cur-task-decomposition
 
 Checklist:
 

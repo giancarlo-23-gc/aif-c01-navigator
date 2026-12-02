@@ -1,7 +1,46 @@
 {
   "version": "2026.11.29-aif.1",
-  "generatedAt": "2026-11-30T23:26:27.998Z",
+  "generatedAt": "2026-12-02T08:02:00.953Z",
   "pendingChanges": [
+    {
+      "sourceId": "agent-identity-features",
+      "title": "AgentCore Identity: vault, escopo e verificação",
+      "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/key-features-and-benefits.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:02:00.353Z",
+      "currentHash": "59d45afc042d14cf3f32a5df22940d2c6c5ba8e53ced4846cf07d0d2098e073f",
+      "affectedBlueprintIds": [
+        "aif-d5-cur-delegation-patterns",
+        "aif-d5-cur-vault-no-prompt",
+        "aif-d5-cur-token-integrity",
+        "aif-d5-cur-credentials-url"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "agent-policy-permissions",
+      "title": "Permissões de execução e administração de Policy",
+      "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy-permissions.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:02:00.353Z",
+      "currentHash": "cd9431187b3fa4be407d072ac0eec4af6838a90ae25843743a1c23a8c43c6a9b",
+      "affectedBlueprintIds": [
+        "aif-d5-cur-gateway-role-separation"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
     {
       "sourceId": "agentcore",
       "title": "Amazon Bedrock AgentCore",
@@ -29,6 +68,78 @@
         "aif-d2-cur-managed-bedrock-agents",
         "aif-d2-cur-application-end-to-end-latency",
         "aif-d2-cur-aws-service-layer-map"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "bedrock-pricing",
+      "title": "Modelos de cobrança Bedrock",
+      "url": "https://aws.amazon.com/bedrock/pricing/",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:02:00.353Z",
+      "currentHash": "367dfcd9c46016e219790534062f796821d6a0dafa6f32f2b6edbda8dc685483",
+      "affectedBlueprintIds": [
+        "aif-d2-131",
+        "aif-d2-132",
+        "aif-d2-133",
+        "aif-d3-001",
+        "aif-d5-002",
+        "aif-d5-007",
+        "aif-d5-008",
+        "aif-d5-013",
+        "aif-d5-014",
+        "aif-d2-cur-retry-unit-cost-calculation",
+        "aif-d2-cur-throughput-output-length",
+        "aif-d2-cur-total-application-cost",
+        "aif-d2-cur-cost-distribution",
+        "aif-d2-cur-benchmark-portability",
+        "aif-d2-cur-language-token-budget",
+        "aif-d2-cur-provisioned-demand-forecast",
+        "aif-d2-cur-provisioned-idle-cost",
+        "aif-d2-cur-hypothetical-token-price-calculation",
+        "aif-d2-cur-cache-observed-billing",
+        "aif-d2-cur-input-output-token-estimate",
+        "aif-d2-cur-custom-model-serving-check",
+        "aif-d3-cur-quality-cost-constraint",
+        "aif-d3-cur-task-routing",
+        "aif-d3-cur-customization-cost-calculation",
+        "aif-d3-cur-customization-cost-horizon",
+        "aif-d3-cur-distillation-economics",
+        "aif-d3-cur-distillation-generation-expense"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "iam",
+      "title": "AWS IAM",
+      "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:02:00.353Z",
+      "currentHash": "19b951535b6ea95ba677a0d00902adf230b729dd36f3c6dc6ff5f07ddf423b96",
+      "affectedBlueprintIds": [
+        "aif-d5-001",
+        "aif-d5-002",
+        "aif-d5-003",
+        "aif-d5-004",
+        "aif-d5-006",
+        "aif-d5-m01",
+        "aif-d5-cur-authenticated-not-authorized",
+        "aif-d5-cur-explicit-deny",
+        "aif-d5-cur-authorization-unavailable",
+        "aif-d5-cur-key-creator-permissions",
+        "aif-d5-cur-private-connectivity-no-permission"
       ],
       "status": "pending",
       "requiredActions": [
@@ -85,6 +196,126 @@
         "aif-d4-cur-monitor-response",
         "aif-d4-cur-clarify-phase",
         "aif-d4-cur-fairness-cycle"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "models-regions",
+      "title": "Disponibilidade regional de modelos Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:02:00.353Z",
+      "currentHash": "d0eb0ac494b7382400cba999310f4c5b8aeda253fa99654528143b797ce46834",
+      "affectedBlueprintIds": [
+        "aif-d3-001",
+        "aif-d2-cur-bedrock-model-feature-check",
+        "aif-d2-cur-regional-model-availability",
+        "aif-d2-cur-quota-versus-reserved-capacity",
+        "aif-d3-cur-modality-gate"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "prompt-cache",
+      "title": "Prompt caching: elegibilidade, leitura e escrita",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-caching.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:02:00.353Z",
+      "currentHash": "176cd89e5da36d4a263c13712ac32b0ed1f97aad6720c0aeecbbbaba184d0f30",
+      "affectedBlueprintIds": [
+        "aif-d2-133",
+        "aif-d3-012",
+        "aif-d2-cur-cache-observed-billing",
+        "aif-d2-cur-cache-expiration",
+        "aif-d3-cur-cache-prefix-placement",
+        "aif-d3-cur-cache-versus-answer"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "strands",
+      "title": "Strands Agents: componentes do agente",
+      "url": "https://strandsagents.com/docs/user-guide/sdk/agents/",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:02:00.353Z",
+      "currentHash": "19adb758c973fbebb1f49bf9b0e61b1e01a5594a89bcbde5a45eb89a4b9b8ff8",
+      "affectedBlueprintIds": [
+        "aif-d2-017",
+        "aif-d2-019",
+        "aif-d2-021",
+        "aif-d3-011",
+        "aif-d3-022",
+        "aif-d2-m01",
+        "aif-d2-p01",
+        "aif-d2-cur-conversation-advantage",
+        "aif-d2-cur-agent-goal-success",
+        "aif-d2-cur-parameters-not-context",
+        "aif-d2-cur-conversation-reference",
+        "aif-d2-cur-agent-plan-execution",
+        "aif-d2-cur-agent-tool-feedback",
+        "aif-d2-cur-agent-termination",
+        "aif-d2-cur-handoff-context",
+        "aif-d2-cur-agent-output-contract",
+        "aif-d2-cur-checkpoint-versus-memory",
+        "aif-d2-cur-context-compression",
+        "aif-d2-cur-memory-correction",
+        "aif-d2-cur-tool-failure-observation",
+        "aif-d2-cur-strands-sdk",
+        "aif-d2-cur-strands-model-choice",
+        "aif-d2-cur-strands-custom-tools",
+        "aif-d2-cur-strands-runtime-choice",
+        "aif-d2-cur-aws-service-layer-map",
+        "aif-d3-cur-tool-failure-state",
+        "aif-d3-cur-conversation-history",
+        "aif-d3-cur-context-pruning",
+        "aif-d3-cur-summary-state-risk"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "strands-multi",
+      "title": "Strands Agents: coordenação de agentes",
+      "url": "https://strandsagents.com/docs/user-guide/sdk/multi-agent/multi-agent-patterns/",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:02:00.353Z",
+      "currentHash": "1dd6414c619c4cfdfa0e7ee18d0d45cf0aefc216c206270131376cb957f46dbc",
+      "affectedBlueprintIds": [
+        "aif-d2-022",
+        "aif-d2-023",
+        "aif-d2-cur-agent-versus-fixed-automation",
+        "aif-d2-cur-parallel-dependent-tools",
+        "aif-d2-cur-workflow-autonomy",
+        "aif-d2-cur-supervisor-handoff",
+        "aif-d2-cur-handoff-context",
+        "aif-d2-cur-agent-output-contract",
+        "aif-d2-cur-multiagent-complexity",
+        "aif-d2-cur-strands-agent-patterns",
+        "aif-d3-cur-fixed-flow-versus-agent",
+        "aif-d3-cur-task-decomposition"
       ],
       "status": "pending",
       "requiredActions": [
