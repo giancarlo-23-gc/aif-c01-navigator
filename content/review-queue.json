@@ -1,6 +1,6 @@
 {
   "version": "2026.11.29-aif.1",
-  "generatedAt": "2026-12-02T08:02:00.953Z",
+  "generatedAt": "2026-12-03T12:39:32.498Z",
   "pendingChanges": [
     {
       "sourceId": "agent-identity-features",
@@ -68,6 +68,24 @@
         "aif-d2-cur-managed-bedrock-agents",
         "aif-d2-cur-application-end-to-end-latency",
         "aif-d2-cur-aws-service-layer-map"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "aurora-vector",
+      "title": "Aurora PostgreSQL como armazenamento vetorial",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraPostgreSQL.VectorDB.html",
+      "tier": "service",
+      "detectedAt": "2026-12-03T12:39:30.683Z",
+      "currentHash": "a3385d9e26c58961434363b0adb5da8c2363ab9122b4d2d1965c6901d0eafb45",
+      "affectedBlueprintIds": [
+        "aif-d3-cur-aurora-vector-choice"
       ],
       "status": "pending",
       "requiredActions": [

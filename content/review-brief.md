@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **11**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **12**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AgentCore Identity: vault, escopo e verificação
 
@@ -33,6 +33,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html
 - Detectada em: 2026-11-30T23:26:27.182Z
 - Questões afetadas: aif-d2-021, aif-d2-130, aif-d3-011, aif-d2-m01, aif-d2-cur-checkpoint-versus-memory, aif-d2-cur-memory-correction, aif-d2-cur-strands-runtime-choice, aif-d2-cur-agentcore-runtime, aif-d2-cur-agentcore-memory, aif-d2-cur-agentcore-gateway, aif-d2-cur-agentcore-identity, aif-d2-cur-agentcore-observability, aif-d2-cur-agentcore-code-interpreter, aif-d2-cur-agentcore-browser, aif-d2-cur-agentcore-evaluations, aif-d2-cur-agentcore-modularity, aif-d2-cur-managed-bedrock-agents, aif-d2-cur-application-end-to-end-latency, aif-d2-cur-aws-service-layer-map
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Aurora PostgreSQL como armazenamento vetorial
+
+- Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraPostgreSQL.VectorDB.html
+- Detectada em: 2026-12-03T12:39:30.683Z
+- Questões afetadas: aif-d3-cur-aurora-vector-choice
 
 Checklist:
 
