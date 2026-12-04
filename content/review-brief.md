@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **12**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **13**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AgentCore Identity: vault, escopo e verificação
 
@@ -109,7 +109,7 @@ Checklist:
 ## Disponibilidade regional de modelos Bedrock
 
 - Fonte: https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html
-- Detectada em: 2026-12-02T08:02:00.353Z
+- Detectada em: 2026-12-04T19:09:50.661Z
 - Questões afetadas: aif-d3-001, aif-d2-cur-bedrock-model-feature-check, aif-d2-cur-regional-model-availability, aif-d2-cur-quota-versus-reserved-capacity, aif-d3-cur-modality-gate
 
 Checklist:
@@ -124,6 +124,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-caching.html
 - Detectada em: 2026-12-02T08:02:00.353Z
 - Questões afetadas: aif-d2-133, aif-d3-012, aif-d2-cur-cache-observed-billing, aif-d2-cur-cache-expiration, aif-d3-cur-cache-prefix-placement, aif-d3-cur-cache-versus-answer
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## IA responsável na AWS
+
+- Fonte: https://aws.amazon.com/ai/responsible-ai/
+- Detectada em: 2026-12-04T19:09:50.661Z
+- Questões afetadas: aif-d2-075, aif-d4-001, aif-d4-002, aif-d4-003, aif-d4-004, aif-d4-008, aif-d4-009, aif-d4-010, aif-d4-011, aif-d4-014, aif-d4-m01, aif-d4-m02, aif-d4-p01, aif-d5-o01, aif-d1-cur-explanation-fit, aif-d1-cur-generation-verification-cost, aif-d1-cur-domain-data-shift, aif-d1-cur-human-escalation, aif-d1-cur-evaluation-population, aif-d1-cur-human-bias-data, aif-d1-cur-per-class-metrics, aif-d2-cur-interpretability-limit, aif-d4-cur-intersection-hidden, aif-d4-cur-unobserved-labels, aif-d4-cur-feedback-loop, aif-d4-cur-historical-proxy, aif-d4-cur-missing-outcome, aif-d4-cur-statistical-vs-social, aif-d4-cur-perturbation-invariance, aif-d4-cur-changed-meaning, aif-d4-cur-shortcut-test, aif-d4-cur-adversarial-plus-natural, aif-d4-cur-abstention-validation, aif-d4-cur-human-sampling-blindspot, aif-d4-cur-human-authority, aif-d4-cur-queue-safe-default, aif-d4-cur-blind-independent-review, aif-d4-cur-rights-provenance, aif-d4-cur-safe-but-wrong, aif-d4-cur-explanations-not-fairness
 
 Checklist:
 
