@@ -1,6 +1,6 @@
 {
   "version": "2026.11.29-aif.1",
-  "generatedAt": "2026-12-04T19:09:51.716Z",
+  "generatedAt": "2026-12-05T18:48:07.154Z",
   "pendingChanges": [
     {
       "sourceId": "agent-identity-features",
@@ -100,8 +100,8 @@
       "title": "Modelos de cobrança Bedrock",
       "url": "https://aws.amazon.com/bedrock/pricing/",
       "tier": "service",
-      "detectedAt": "2026-12-02T08:02:00.353Z",
-      "currentHash": "367dfcd9c46016e219790534062f796821d6a0dafa6f32f2b6edbda8dc685483",
+      "detectedAt": "2026-12-05T18:48:06.322Z",
+      "currentHash": "d1fbaa12253757685759d4e51dfec99ccfe796e5d785d2fa9d097db9e7e03680",
       "affectedBlueprintIds": [
         "aif-d2-131",
         "aif-d2-132",
@@ -228,8 +228,8 @@
       "title": "Disponibilidade regional de modelos Bedrock",
       "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html",
       "tier": "service",
-      "detectedAt": "2026-12-04T19:09:50.661Z",
-      "currentHash": "1c9529ab100ca452a9651f8d5a2449648439e92d130f5dc5defe23563c597968",
+      "detectedAt": "2026-12-05T18:48:06.322Z",
+      "currentHash": "9d72b535ef541449f05e9232089090c0f78784cd1f719f866653a203a25ad6b8",
       "affectedBlueprintIds": [
         "aif-d3-001",
         "aif-d2-cur-bedrock-model-feature-check",
@@ -330,8 +330,8 @@
       "title": "Strands Agents: componentes do agente",
       "url": "https://strandsagents.com/docs/user-guide/sdk/agents/",
       "tier": "service",
-      "detectedAt": "2026-12-02T08:02:00.353Z",
-      "currentHash": "19adb758c973fbebb1f49bf9b0e61b1e01a5594a89bcbde5a45eb89a4b9b8ff8",
+      "detectedAt": "2026-12-05T18:48:06.322Z",
+      "currentHash": "58b16e303fa350f3b4a29ba7dad767cc5b8e4d606c869c3d527dfb35955976d2",
       "affectedBlueprintIds": [
         "aif-d2-017",
         "aif-d2-019",
@@ -376,8 +376,8 @@
       "title": "Strands Agents: coordenação de agentes",
       "url": "https://strandsagents.com/docs/user-guide/sdk/multi-agent/multi-agent-patterns/",
       "tier": "service",
-      "detectedAt": "2026-12-02T08:02:00.353Z",
-      "currentHash": "1dd6414c619c4cfdfa0e7ee18d0d45cf0aefc216c206270131376cb957f46dbc",
+      "detectedAt": "2026-12-05T18:48:06.322Z",
+      "currentHash": "ff2e099d5853ec1a3e0a0ff1903937ac4b4b0b7bd5e2fd322e6b3eb9ba29282c",
       "affectedBlueprintIds": [
         "aif-d2-022",
         "aif-d2-023",

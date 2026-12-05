@@ -57,7 +57,7 @@ Checklist:
 ## Modelos de cobrança Bedrock
 
 - Fonte: https://aws.amazon.com/bedrock/pricing/
-- Detectada em: 2026-12-02T08:02:00.353Z
+- Detectada em: 2026-12-05T18:48:06.322Z
 - Questões afetadas: aif-d2-131, aif-d2-132, aif-d2-133, aif-d3-001, aif-d5-002, aif-d5-007, aif-d5-008, aif-d5-013, aif-d5-014, aif-d2-cur-retry-unit-cost-calculation, aif-d2-cur-throughput-output-length, aif-d2-cur-total-application-cost, aif-d2-cur-cost-distribution, aif-d2-cur-benchmark-portability, aif-d2-cur-language-token-budget, aif-d2-cur-provisioned-demand-forecast, aif-d2-cur-provisioned-idle-cost, aif-d2-cur-hypothetical-token-price-calculation, aif-d2-cur-cache-observed-billing, aif-d2-cur-input-output-token-estimate, aif-d2-cur-custom-model-serving-check, aif-d3-cur-quality-cost-constraint, aif-d3-cur-task-routing, aif-d3-cur-customization-cost-calculation, aif-d3-cur-customization-cost-horizon, aif-d3-cur-distillation-economics, aif-d3-cur-distillation-generation-expense
 
 Checklist:
@@ -109,7 +109,7 @@ Checklist:
 ## Disponibilidade regional de modelos Bedrock
 
 - Fonte: https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html
-- Detectada em: 2026-12-04T19:09:50.661Z
+- Detectada em: 2026-12-05T18:48:06.322Z
 - Questões afetadas: aif-d3-001, aif-d2-cur-bedrock-model-feature-check, aif-d2-cur-regional-model-availability, aif-d2-cur-quota-versus-reserved-capacity, aif-d3-cur-modality-gate
 
 Checklist:
@@ -148,7 +148,7 @@ Checklist:
 ## Strands Agents: componentes do agente
 
 - Fonte: https://strandsagents.com/docs/user-guide/sdk/agents/
-- Detectada em: 2026-12-02T08:02:00.353Z
+- Detectada em: 2026-12-05T18:48:06.322Z
 - Questões afetadas: aif-d2-017, aif-d2-019, aif-d2-021, aif-d3-011, aif-d3-022, aif-d2-m01, aif-d2-p01, aif-d2-cur-conversation-advantage, aif-d2-cur-agent-goal-success, aif-d2-cur-parameters-not-context, aif-d2-cur-conversation-reference, aif-d2-cur-agent-plan-execution, aif-d2-cur-agent-tool-feedback, aif-d2-cur-agent-termination, aif-d2-cur-handoff-context, aif-d2-cur-agent-output-contract, aif-d2-cur-checkpoint-versus-memory, aif-d2-cur-context-compression, aif-d2-cur-memory-correction, aif-d2-cur-tool-failure-observation, aif-d2-cur-strands-sdk, aif-d2-cur-strands-model-choice, aif-d2-cur-strands-custom-tools, aif-d2-cur-strands-runtime-choice, aif-d2-cur-aws-service-layer-map, aif-d3-cur-tool-failure-state, aif-d3-cur-conversation-history, aif-d3-cur-context-pruning, aif-d3-cur-summary-state-risk
 
 Checklist:
@@ -161,7 +161,7 @@ Checklist:
 ## Strands Agents: coordenação de agentes
 
 - Fonte: https://strandsagents.com/docs/user-guide/sdk/multi-agent/multi-agent-patterns/
-- Detectada em: 2026-12-02T08:02:00.353Z
+- Detectada em: 2026-12-05T18:48:06.322Z
 - Questões afetadas: aif-d2-022, aif-d2-023, aif-d2-cur-agent-versus-fixed-automation, aif-d2-cur-parallel-dependent-tools, aif-d2-cur-workflow-autonomy, aif-d2-cur-supervisor-handoff, aif-d2-cur-handoff-context, aif-d2-cur-agent-output-contract, aif-d2-cur-multiagent-complexity, aif-d2-cur-strands-agent-patterns, aif-d3-cur-fixed-flow-versus-agent, aif-d3-cur-task-decomposition
 
 Checklist:
