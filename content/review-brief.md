@@ -31,7 +31,7 @@ Checklist:
 ## Amazon Bedrock AgentCore
 
 - Fonte: https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html
-- Detectada em: 2026-11-30T23:26:27.182Z
+- Detectada em: 2026-12-10T00:56:20.998Z
 - Questões afetadas: aif-d2-021, aif-d2-130, aif-d3-011, aif-d2-m01, aif-d2-cur-checkpoint-versus-memory, aif-d2-cur-memory-correction, aif-d2-cur-strands-runtime-choice, aif-d2-cur-agentcore-runtime, aif-d2-cur-agentcore-memory, aif-d2-cur-agentcore-gateway, aif-d2-cur-agentcore-identity, aif-d2-cur-agentcore-observability, aif-d2-cur-agentcore-code-interpreter, aif-d2-cur-agentcore-browser, aif-d2-cur-agentcore-evaluations, aif-d2-cur-agentcore-modularity, aif-d2-cur-managed-bedrock-agents, aif-d2-cur-application-end-to-end-latency, aif-d2-cur-aws-service-layer-map
 
 Checklist:
