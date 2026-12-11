@@ -1,6 +1,6 @@
 {
   "version": "2026.11.29-aif.1",
-  "generatedAt": "2026-12-10T00:56:21.633Z",
+  "generatedAt": "2026-12-11T03:33:32.293Z",
   "pendingChanges": [
     {
       "sourceId": "agent-identity-features",
@@ -330,8 +330,8 @@
       "title": "Strands Agents: componentes do agente",
       "url": "https://strandsagents.com/docs/user-guide/sdk/agents/",
       "tier": "service",
-      "detectedAt": "2026-12-05T18:48:06.322Z",
-      "currentHash": "58b16e303fa350f3b4a29ba7dad767cc5b8e4d606c869c3d527dfb35955976d2",
+      "detectedAt": "2026-12-11T03:33:31.231Z",
+      "currentHash": "d51175e6230b4d723ca09540c36c0f6787854c4cb74818615117c16b1c7719cf",
       "affectedBlueprintIds": [
         "aif-d2-017",
         "aif-d2-019",
@@ -376,8 +376,8 @@
       "title": "Strands Agents: coordenação de agentes",
       "url": "https://strandsagents.com/docs/user-guide/sdk/multi-agent/multi-agent-patterns/",
       "tier": "service",
-      "detectedAt": "2026-12-05T18:48:06.322Z",
-      "currentHash": "ff2e099d5853ec1a3e0a0ff1903937ac4b4b0b7bd5e2fd322e6b3eb9ba29282c",
+      "detectedAt": "2026-12-11T03:33:31.231Z",
+      "currentHash": "58a7b394364a501261f02484e129fcf56ea8b741c85805ff248b593d703f488d",
       "affectedBlueprintIds": [
         "aif-d2-022",
         "aif-d2-023",
