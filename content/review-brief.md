@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **13**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **15**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AgentCore Identity: vault, escopo e verificação
 
@@ -59,6 +59,32 @@ Checklist:
 - Fonte: https://aws.amazon.com/bedrock/pricing/
 - Detectada em: 2026-12-05T18:48:06.322Z
 - Questões afetadas: aif-d2-131, aif-d2-132, aif-d2-133, aif-d3-001, aif-d5-002, aif-d5-007, aif-d5-008, aif-d5-013, aif-d5-014, aif-d2-cur-retry-unit-cost-calculation, aif-d2-cur-throughput-output-length, aif-d2-cur-total-application-cost, aif-d2-cur-cost-distribution, aif-d2-cur-benchmark-portability, aif-d2-cur-language-token-budget, aif-d2-cur-provisioned-demand-forecast, aif-d2-cur-provisioned-idle-cost, aif-d2-cur-hypothetical-token-price-calculation, aif-d2-cur-cache-observed-billing, aif-d2-cur-input-output-token-estimate, aif-d2-cur-custom-model-serving-check, aif-d3-cur-quality-cost-constraint, aif-d3-cur-task-routing, aif-d3-cur-customization-cost-calculation, aif-d3-cur-customization-cost-horizon, aif-d3-cur-distillation-economics, aif-d3-cur-distillation-generation-expense
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Perfis geográficos e globais de inferência
+
+- Fonte: https://docs.aws.amazon.com/bedrock/latest/userguide/cross-region-inference.html
+- Detectada em: 2026-12-12T03:25:51.505Z
+- Questões afetadas: aif-d2-137, aif-d2-cur-source-region-versus-processing, aif-d2-cur-geographic-global-profile, aif-d2-cur-cross-region-capacity, aif-d5-cur-source-log-vs-processing-region, aif-d5-cur-geography-not-single-region, aif-d5-cur-region-enable-not-routing-control
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Personalização de modelos no Bedrock
+
+- Fonte: https://docs.aws.amazon.com/bedrock/latest/userguide/custom-models.html
+- Detectada em: 2026-12-12T03:25:51.505Z
+- Questões afetadas: aif-d2-011, aif-d3-002, aif-d3-020, aif-d3-023, aif-d3-027, aif-d5-007, aif-d5-008, aif-d5-014, aif-d3-p01, aif-d2-cur-bedrock-customization-service, aif-d2-cur-custom-model-serving-check, aif-d3-cur-model-size-tradeoff, aif-d3-cur-customization-cost-calculation, aif-d3-cur-customization-cost-horizon, aif-d3-cur-small-example-first, aif-d3-cur-combine-rag-finetuning, aif-d3-cur-distillation-economics, aif-d3-cur-pretraining-proportionality, aif-d3-cur-training-data-scale, aif-d3-cur-instruction-task-diversity, aif-d3-cur-adaptation-combination, aif-d3-cur-customization-support, aif-d3-cur-pair-alignment, aif-d3-cur-request-specific-format, aif-d3-cur-epoch-token-calculation, aif-d5-cur-delete-not-unlearning
 
 Checklist:
 
