@@ -1,6 +1,6 @@
 {
   "version": "2026.11.29-aif.1",
-  "generatedAt": "2026-12-14T01:57:26.632Z",
+  "generatedAt": "2026-12-15T07:42:48.323Z",
   "pendingChanges": [
     {
       "sourceId": "agent-identity-features",
@@ -326,6 +326,24 @@
         "aif-d2-cur-cache-expiration",
         "aif-d3-cur-cache-prefix-placement",
         "aif-d3-cur-cache-versus-answer"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "rds-pgvector",
+      "title": "Extensões e versões do RDS para PostgreSQL",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/PostgreSQLReleaseNotes/postgresql-extensions.html",
+      "tier": "service",
+      "detectedAt": "2026-12-15T07:42:47.309Z",
+      "currentHash": "e6326fb4ac016515264cdd9d7e2fe62c3c6a1dbc6292677d1d7cc91bad2f14c0",
+      "affectedBlueprintIds": [
+        "aif-d3-cur-rds-vector-capability"
       ],
       "status": "pending",
       "requiredActions": [

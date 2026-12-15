@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **15**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **16**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AgentCore Identity: vault, escopo e verificação
 
@@ -150,6 +150,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-caching.html
 - Detectada em: 2026-12-02T08:02:00.353Z
 - Questões afetadas: aif-d2-133, aif-d3-012, aif-d2-cur-cache-observed-billing, aif-d2-cur-cache-expiration, aif-d3-cur-cache-prefix-placement, aif-d3-cur-cache-versus-answer
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Extensões e versões do RDS para PostgreSQL
+
+- Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/PostgreSQLReleaseNotes/postgresql-extensions.html
+- Detectada em: 2026-12-15T07:42:47.309Z
+- Questões afetadas: aif-d3-cur-rds-vector-capability
 
 Checklist:
 
