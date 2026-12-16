@@ -1,6 +1,6 @@
 {
   "version": "2026.11.29-aif.1",
-  "generatedAt": "2026-12-15T07:42:48.323Z",
+  "generatedAt": "2026-12-16T04:46:21.108Z",
   "pendingChanges": [
     {
       "sourceId": "agent-identity-features",
@@ -140,6 +140,31 @@
       ]
     },
     {
+      "sourceId": "bedrock-security",
+      "title": "Segurança no Amazon Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/security.html",
+      "tier": "service",
+      "detectedAt": "2026-12-16T04:46:20.104Z",
+      "currentHash": "5ebab1c038622891d81c1671995a2637b5376da8d47775a4c44a95c10aa7af1b",
+      "affectedBlueprintIds": [
+        "aif-d2-137",
+        "aif-d5-004",
+        "aif-d5-007",
+        "aif-d5-008",
+        "aif-d5-m01",
+        "aif-d5-m02",
+        "aif-d2-cur-managed-service-responsibilities",
+        "aif-d2-cur-managed-security-no-auto-compliance"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "cross-region",
       "title": "Perfis geográficos e globais de inferência",
       "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/cross-region-inference.html",
@@ -168,8 +193,8 @@
       "title": "Personalização de modelos no Bedrock",
       "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/custom-models.html",
       "tier": "service",
-      "detectedAt": "2026-12-12T03:25:51.505Z",
-      "currentHash": "b591d2cc470beb4cf330ce333baf51d0cda0fe380a6281e24b527a8de280349f",
+      "detectedAt": "2026-12-16T04:46:20.104Z",
+      "currentHash": "7da80817bfefe3a82d19050bb8e58a6932a44c78cd907434dec99eeec461b060",
       "affectedBlueprintIds": [
         "aif-d2-011",
         "aif-d3-002",

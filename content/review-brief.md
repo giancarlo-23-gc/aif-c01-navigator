@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **16**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **17**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AgentCore Identity: vault, escopo e verificação
 
@@ -67,6 +67,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Segurança no Amazon Bedrock
+
+- Fonte: https://docs.aws.amazon.com/bedrock/latest/userguide/security.html
+- Detectada em: 2026-12-16T04:46:20.104Z
+- Questões afetadas: aif-d2-137, aif-d5-004, aif-d5-007, aif-d5-008, aif-d5-m01, aif-d5-m02, aif-d2-cur-managed-service-responsibilities, aif-d2-cur-managed-security-no-auto-compliance
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Perfis geográficos e globais de inferência
 
 - Fonte: https://docs.aws.amazon.com/bedrock/latest/userguide/cross-region-inference.html
@@ -83,7 +96,7 @@ Checklist:
 ## Personalização de modelos no Bedrock
 
 - Fonte: https://docs.aws.amazon.com/bedrock/latest/userguide/custom-models.html
-- Detectada em: 2026-12-12T03:25:51.505Z
+- Detectada em: 2026-12-16T04:46:20.104Z
 - Questões afetadas: aif-d2-011, aif-d3-002, aif-d3-020, aif-d3-023, aif-d3-027, aif-d5-007, aif-d5-008, aif-d5-014, aif-d3-p01, aif-d2-cur-bedrock-customization-service, aif-d2-cur-custom-model-serving-check, aif-d3-cur-model-size-tradeoff, aif-d3-cur-customization-cost-calculation, aif-d3-cur-customization-cost-horizon, aif-d3-cur-small-example-first, aif-d3-cur-combine-rag-finetuning, aif-d3-cur-distillation-economics, aif-d3-cur-pretraining-proportionality, aif-d3-cur-training-data-scale, aif-d3-cur-instruction-task-diversity, aif-d3-cur-adaptation-combination, aif-d3-cur-customization-support, aif-d3-cur-pair-alignment, aif-d3-cur-request-specific-format, aif-d3-cur-epoch-token-calculation, aif-d5-cur-delete-not-unlearning
 
 Checklist:
