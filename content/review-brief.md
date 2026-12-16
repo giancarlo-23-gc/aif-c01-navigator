@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **17**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **18**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AgentCore Identity: vault, escopo e verificação
 
@@ -119,6 +119,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Coleta e cobertura de registros de invocação Bedrock
+
+- Fonte: https://docs.aws.amazon.com/bedrock/latest/userguide/model-invocation-logging.html
+- Detectada em: 2026-12-16T19:56:26.611Z
+- Questões afetadas: aif-d5-009, aif-d5-m02, aif-d5-cur-invocation-logging-disabled, aif-d5-cur-logging-endpoint-coverage, aif-d5-cur-large-log-references, aif-d5-cur-interaction-correlation
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Amazon SageMaker Model Cards
 
 - Fonte: https://docs.aws.amazon.com/sagemaker/latest/dg/model-cards.html
@@ -200,7 +213,7 @@ Checklist:
 ## Strands Agents: componentes do agente
 
 - Fonte: https://strandsagents.com/docs/user-guide/sdk/agents/
-- Detectada em: 2026-12-11T03:33:31.231Z
+- Detectada em: 2026-12-16T19:56:26.611Z
 - Questões afetadas: aif-d2-017, aif-d2-019, aif-d2-021, aif-d3-011, aif-d3-022, aif-d2-m01, aif-d2-p01, aif-d2-cur-conversation-advantage, aif-d2-cur-agent-goal-success, aif-d2-cur-parameters-not-context, aif-d2-cur-conversation-reference, aif-d2-cur-agent-plan-execution, aif-d2-cur-agent-tool-feedback, aif-d2-cur-agent-termination, aif-d2-cur-handoff-context, aif-d2-cur-agent-output-contract, aif-d2-cur-checkpoint-versus-memory, aif-d2-cur-context-compression, aif-d2-cur-memory-correction, aif-d2-cur-tool-failure-observation, aif-d2-cur-strands-sdk, aif-d2-cur-strands-model-choice, aif-d2-cur-strands-custom-tools, aif-d2-cur-strands-runtime-choice, aif-d2-cur-aws-service-layer-map, aif-d3-cur-tool-failure-state, aif-d3-cur-conversation-history, aif-d3-cur-context-pruning, aif-d3-cur-summary-state-risk
 
 Checklist:
@@ -213,7 +226,7 @@ Checklist:
 ## Strands Agents: coordenação de agentes
 
 - Fonte: https://strandsagents.com/docs/user-guide/sdk/multi-agent/multi-agent-patterns/
-- Detectada em: 2026-12-11T03:33:31.231Z
+- Detectada em: 2026-12-16T19:56:26.611Z
 - Questões afetadas: aif-d2-022, aif-d2-023, aif-d2-cur-agent-versus-fixed-automation, aif-d2-cur-parallel-dependent-tools, aif-d2-cur-workflow-autonomy, aif-d2-cur-supervisor-handoff, aif-d2-cur-handoff-context, aif-d2-cur-agent-output-contract, aif-d2-cur-multiagent-complexity, aif-d2-cur-strands-agent-patterns, aif-d3-cur-fixed-flow-versus-agent, aif-d3-cur-task-decomposition
 
 Checklist:

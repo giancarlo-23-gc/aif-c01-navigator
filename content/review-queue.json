@@ -1,6 +1,6 @@
 {
   "version": "2026.11.29-aif.1",
-  "generatedAt": "2026-12-16T04:46:21.108Z",
+  "generatedAt": "2026-12-16T19:56:27.640Z",
   "pendingChanges": [
     {
       "sourceId": "agent-identity-features",
@@ -260,6 +260,29 @@
       ]
     },
     {
+      "sourceId": "invocation-logging",
+      "title": "Coleta e cobertura de registros de invocação Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-invocation-logging.html",
+      "tier": "service",
+      "detectedAt": "2026-12-16T19:56:26.611Z",
+      "currentHash": "d2c81c9c40d491be0e0647a1a727c603c41d967232652f6c8b4a9956cca57162",
+      "affectedBlueprintIds": [
+        "aif-d5-009",
+        "aif-d5-m02",
+        "aif-d5-cur-invocation-logging-disabled",
+        "aif-d5-cur-logging-endpoint-coverage",
+        "aif-d5-cur-large-log-references",
+        "aif-d5-cur-interaction-correlation"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "model-cards",
       "title": "Amazon SageMaker Model Cards",
       "url": "https://docs.aws.amazon.com/sagemaker/latest/dg/model-cards.html",
@@ -440,8 +463,8 @@
       "title": "Strands Agents: componentes do agente",
       "url": "https://strandsagents.com/docs/user-guide/sdk/agents/",
       "tier": "service",
-      "detectedAt": "2026-12-11T03:33:31.231Z",
-      "currentHash": "d51175e6230b4d723ca09540c36c0f6787854c4cb74818615117c16b1c7719cf",
+      "detectedAt": "2026-12-16T19:56:26.611Z",
+      "currentHash": "48177b387ade38ce2bef0932badf267446e88ee0a08e287b4e78983ae138aae1",
       "affectedBlueprintIds": [
         "aif-d2-017",
         "aif-d2-019",
@@ -486,8 +509,8 @@
       "title": "Strands Agents: coordenação de agentes",
       "url": "https://strandsagents.com/docs/user-guide/sdk/multi-agent/multi-agent-patterns/",
       "tier": "service",
-      "detectedAt": "2026-12-11T03:33:31.231Z",
-      "currentHash": "58a7b394364a501261f02484e129fcf56ea8b741c85805ff248b593d703f488d",
+      "detectedAt": "2026-12-16T19:56:26.611Z",
+      "currentHash": "de4dee2efdbcf8ebb41d4bfb1610f17387f5db390a9f7516603868a5e75f7d2c",
       "affectedBlueprintIds": [
         "aif-d2-022",
         "aif-d2-023",
