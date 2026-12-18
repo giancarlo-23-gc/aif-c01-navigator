@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **18**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **21**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AgentCore Identity: vault, escopo e verificação
 
@@ -54,6 +54,32 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Amazon Bedrock - conceitos e aplicações
+
+- Fonte: https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html
+- Detectada em: 2026-12-18T16:17:32.857Z
+- Questões afetadas: aif-d2-007, aif-d2-127, aif-d2-128, aif-d1-cur-traditional-vs-fm, aif-d1-cur-fm-pretraining-economics, aif-d1-cur-managed-model-availability, aif-d1-cur-output-schema-fit, aif-d1-cur-agent-boundary, aif-d1-cur-pretrained-freshness, aif-d1-cur-modality-support, aif-d2-cur-hard-selection-constraints, aif-d2-cur-multimodal-directions, aif-d2-cur-image-caption-versus-generation, aif-d2-cur-video-generation-boundary, aif-d2-cur-managed-embedding-model, aif-d2-cur-model-request-compatibility, aif-d2-cur-strands-model-choice, aif-d2-cur-bedrock-knowledge-bases-service, aif-d2-cur-bedrock-customization-service, aif-d2-cur-bedrock-managed-infrastructure, aif-d2-cur-bedrock-model-feature-check, aif-d2-cur-streaming-service-contract, aif-d2-cur-aws-service-layer-map, aif-d3-cur-modality-gate, aif-d3-cur-task-routing
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Proteção de dados no Amazon Bedrock
+
+- Fonte: https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html
+- Detectada em: 2026-12-18T16:17:32.857Z
+- Questões afetadas: aif-d5-004, aif-d5-cur-sensitive-tags, aif-d5-cur-credentials-url, aif-d5-cur-macie-finding-action, aif-d5-cur-managed-data-responsibility
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Modelos de cobrança Bedrock
 
 - Fonte: https://aws.amazon.com/bedrock/pricing/
@@ -67,10 +93,23 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Endpoints privados e políticas para APIs Bedrock
+
+- Fonte: https://docs.aws.amazon.com/bedrock/latest/userguide/vpc-interface-endpoints.html
+- Detectada em: 2026-12-18T16:17:32.857Z
+- Questões afetadas: aif-d5-006, aif-d5-cur-endpoint-routing-evidence, aif-d5-cur-endpoint-api-scope, aif-d5-cur-endpoint-policy-scope
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Segurança no Amazon Bedrock
 
 - Fonte: https://docs.aws.amazon.com/bedrock/latest/userguide/security.html
-- Detectada em: 2026-12-16T04:46:20.104Z
+- Detectada em: 2026-12-18T16:17:32.857Z
 - Questões afetadas: aif-d2-137, aif-d5-004, aif-d5-007, aif-d5-008, aif-d5-m01, aif-d5-m02, aif-d2-cur-managed-service-responsibilities, aif-d2-cur-managed-security-no-auto-compliance
 
 Checklist:

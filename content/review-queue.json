@@ -1,6 +1,6 @@
 {
   "version": "2026.11.29-aif.1",
-  "generatedAt": "2026-12-17T16:39:02.745Z",
+  "generatedAt": "2026-12-18T16:17:33.270Z",
   "pendingChanges": [
     {
       "sourceId": "agent-identity-features",
@@ -96,6 +96,70 @@
       ]
     },
     {
+      "sourceId": "bedrock",
+      "title": "Amazon Bedrock - conceitos e aplicações",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html",
+      "tier": "core",
+      "detectedAt": "2026-12-18T16:17:32.857Z",
+      "currentHash": "a79032412d01b128087fab5e6b7d57ee174a1c6aec635fabf2caf93caaab7fe7",
+      "affectedBlueprintIds": [
+        "aif-d2-007",
+        "aif-d2-127",
+        "aif-d2-128",
+        "aif-d1-cur-traditional-vs-fm",
+        "aif-d1-cur-fm-pretraining-economics",
+        "aif-d1-cur-managed-model-availability",
+        "aif-d1-cur-output-schema-fit",
+        "aif-d1-cur-agent-boundary",
+        "aif-d1-cur-pretrained-freshness",
+        "aif-d1-cur-modality-support",
+        "aif-d2-cur-hard-selection-constraints",
+        "aif-d2-cur-multimodal-directions",
+        "aif-d2-cur-image-caption-versus-generation",
+        "aif-d2-cur-video-generation-boundary",
+        "aif-d2-cur-managed-embedding-model",
+        "aif-d2-cur-model-request-compatibility",
+        "aif-d2-cur-strands-model-choice",
+        "aif-d2-cur-bedrock-knowledge-bases-service",
+        "aif-d2-cur-bedrock-customization-service",
+        "aif-d2-cur-bedrock-managed-infrastructure",
+        "aif-d2-cur-bedrock-model-feature-check",
+        "aif-d2-cur-streaming-service-contract",
+        "aif-d2-cur-aws-service-layer-map",
+        "aif-d3-cur-modality-gate",
+        "aif-d3-cur-task-routing"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "bedrock-data-protection",
+      "title": "Proteção de dados no Amazon Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html",
+      "tier": "service",
+      "detectedAt": "2026-12-18T16:17:32.857Z",
+      "currentHash": "a7b28ac0333c78af3805c593c972ba9b047a20466e4039b8aebd164e1bd1bc30",
+      "affectedBlueprintIds": [
+        "aif-d5-004",
+        "aif-d5-cur-sensitive-tags",
+        "aif-d5-cur-credentials-url",
+        "aif-d5-cur-macie-finding-action",
+        "aif-d5-cur-managed-data-responsibility"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "bedrock-pricing",
       "title": "Modelos de cobrança Bedrock",
       "url": "https://aws.amazon.com/bedrock/pricing/",
@@ -140,12 +204,33 @@
       ]
     },
     {
+      "sourceId": "bedrock-private-endpoints",
+      "title": "Endpoints privados e políticas para APIs Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/vpc-interface-endpoints.html",
+      "tier": "service",
+      "detectedAt": "2026-12-18T16:17:32.857Z",
+      "currentHash": "02423404710c7d6464a66e238305c51053b6fd4e594d1fd9e39e8e484d416a2e",
+      "affectedBlueprintIds": [
+        "aif-d5-006",
+        "aif-d5-cur-endpoint-routing-evidence",
+        "aif-d5-cur-endpoint-api-scope",
+        "aif-d5-cur-endpoint-policy-scope"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "bedrock-security",
       "title": "Segurança no Amazon Bedrock",
       "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/security.html",
       "tier": "service",
-      "detectedAt": "2026-12-16T04:46:20.104Z",
-      "currentHash": "5ebab1c038622891d81c1671995a2637b5376da8d47775a4c44a95c10aa7af1b",
+      "detectedAt": "2026-12-18T16:17:32.857Z",
+      "currentHash": "751554b142d67385ad2bd2124816ec6d6a2fae69aa07b7db3ee7e811135d50aa",
       "affectedBlueprintIds": [
         "aif-d2-137",
         "aif-d5-004",
