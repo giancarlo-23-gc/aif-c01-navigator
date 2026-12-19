@@ -1,6 +1,6 @@
 {
   "version": "2026.11.29-aif.1",
-  "generatedAt": "2026-12-18T17:02:10.245Z",
+  "generatedAt": "2026-12-19T15:29:11.548Z",
   "pendingChanges": [
     {
       "sourceId": "agent-identity-features",
@@ -164,8 +164,8 @@
       "title": "Modelos de cobrança Bedrock",
       "url": "https://aws.amazon.com/bedrock/pricing/",
       "tier": "service",
-      "detectedAt": "2026-12-05T18:48:06.322Z",
-      "currentHash": "d1fbaa12253757685759d4e51dfec99ccfe796e5d785d2fa9d097db9e7e03680",
+      "detectedAt": "2026-12-19T15:29:10.769Z",
+      "currentHash": "ba7b4e4c532762c5ea53984a18dfa65c446fbf92cbc61b8d2d4c547d8f795b2d",
       "affectedBlueprintIds": [
         "aif-d2-131",
         "aif-d2-132",
@@ -240,6 +240,36 @@
         "aif-d5-m02",
         "aif-d2-cur-managed-service-responsibilities",
         "aif-d2-cur-managed-security-no-auto-compliance"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "cloudtrail",
+      "title": "AWS CloudTrail",
+      "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html",
+      "tier": "service",
+      "detectedAt": "2026-12-19T15:29:10.769Z",
+      "currentHash": "0b4483416010d195d62d9d24b595b637603253600e91fc9f77f2d5513160be55",
+      "affectedBlueprintIds": [
+        "aif-d4-013",
+        "aif-d5-003",
+        "aif-d5-006",
+        "aif-d5-009",
+        "aif-d5-010",
+        "aif-d5-011",
+        "aif-d5-012",
+        "aif-d5-m02",
+        "aif-d5-p01",
+        "aif-d5-cur-config-historical-question",
+        "aif-d5-cur-invocation-logging-disabled",
+        "aif-d5-cur-source-log-vs-processing-region",
+        "aif-d5-cur-consent-change-record"
       ],
       "status": "pending",
       "requiredActions": [
@@ -358,6 +388,29 @@
         "aif-d5-cur-logging-endpoint-coverage",
         "aif-d5-cur-large-log-references",
         "aif-d5-cur-interaction-correlation"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "kiro",
+      "title": "Kiro: specs, steering, hooks e ferramentas",
+      "url": "https://kiro.dev/docs/how-kiro-works.md",
+      "tier": "service",
+      "detectedAt": "2026-12-19T15:29:10.769Z",
+      "currentHash": "eb81c57224efeacbb2068e7c5d80fa0ba69e4f27844b11d7563d14207d9e42af",
+      "affectedBlueprintIds": [
+        "aif-d2-cur-kiro-development",
+        "aif-d2-cur-kiro-specs",
+        "aif-d2-cur-kiro-steering",
+        "aif-d2-cur-kiro-hooks",
+        "aif-d2-cur-kiro-mcp-integration",
+        "aif-d2-cur-kiro-controls"
       ],
       "status": "pending",
       "requiredActions": [
@@ -491,8 +544,8 @@
       "title": "IA responsável na AWS",
       "url": "https://aws.amazon.com/ai/responsible-ai/",
       "tier": "core",
-      "detectedAt": "2026-12-04T19:09:50.661Z",
-      "currentHash": "f240d20626c1daeb78ad5186b2964a66e97f6241caf0d055a4ccc8de575ada31",
+      "detectedAt": "2026-12-19T15:29:10.769Z",
+      "currentHash": "2165d6309cb980842341e6e2c4374902e0059b8e44cb708bb9a764b7779f850e",
       "affectedBlueprintIds": [
         "aif-d2-075",
         "aif-d4-001",
