@@ -1,6 +1,6 @@
 {
   "version": "2026.11.29-aif.1",
-  "generatedAt": "2026-12-20T15:42:09.345Z",
+  "generatedAt": "2026-12-21T19:50:25.549Z",
   "pendingChanges": [
     {
       "sourceId": "agent-identity-features",
@@ -411,6 +411,31 @@
         "aif-d2-cur-kiro-hooks",
         "aif-d2-cur-kiro-mcp-integration",
         "aif-d2-cur-kiro-controls"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "mcp-architecture",
+      "title": "MCP: arquitetura e primitivas do protocolo",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture",
+      "tier": "service",
+      "detectedAt": "2026-12-21T19:50:24.177Z",
+      "currentHash": "02595521fd3302cac9956b5eb2884eb6ef4422b90df03c2a4bc0434e80a97a27",
+      "affectedBlueprintIds": [
+        "aif-d2-020",
+        "aif-d2-cur-mcp-components",
+        "aif-d2-cur-tool-contract",
+        "aif-d2-cur-mcp-primitives",
+        "aif-d2-cur-mcp-reasoning-boundary",
+        "aif-d2-cur-kiro-mcp-integration",
+        "aif-d2-cur-kiro-controls",
+        "aif-d2-cur-agentcore-gateway"
       ],
       "status": "pending",
       "requiredActions": [
