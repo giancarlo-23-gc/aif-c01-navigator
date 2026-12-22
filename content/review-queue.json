@@ -1,6 +1,6 @@
 {
   "version": "2026.11.29-aif.1",
-  "generatedAt": "2026-12-21T19:50:25.549Z",
+  "generatedAt": "2026-12-22T17:34:51.652Z",
   "pendingChanges": [
     {
       "sourceId": "agent-identity-features",
@@ -100,8 +100,8 @@
       "title": "Amazon Bedrock - conceitos e aplicações",
       "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html",
       "tier": "core",
-      "detectedAt": "2026-12-18T16:17:32.857Z",
-      "currentHash": "a79032412d01b128087fab5e6b7d57ee174a1c6aec635fabf2caf93caaab7fe7",
+      "detectedAt": "2026-12-22T17:34:50.630Z",
+      "currentHash": "be871ff85d29f235b44077ff112669f4b955645eee1661a96aace3d11fe74435",
       "affectedBlueprintIds": [
         "aif-d2-007",
         "aif-d2-127",
@@ -347,6 +347,38 @@
       ]
     },
     {
+      "sourceId": "exam-guide",
+      "title": "Guia do exame AIF-C01",
+      "url": "https://docs.aws.amazon.com/pt_br/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html",
+      "tier": "exam",
+      "detectedAt": "2026-12-22T17:34:50.630Z",
+      "currentHash": "958745ea4691f390bb6c4d86bc4229d9ca3a8d02ac33152d029afef3d8592ad6",
+      "affectedBlueprintIds": [],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "exam-revisions",
+      "title": "Revisões do guia AIF-C01",
+      "url": "https://docs.aws.amazon.com/pt_br/aws-certification/latest/ai-practitioner-01/aif-01-revisions.html",
+      "tier": "exam",
+      "detectedAt": "2026-12-22T17:34:50.630Z",
+      "currentHash": "24ed6c2e1b15cdbd4f95aff67a15e9d84347d7cdc3c21ad7ef9de7420ef7097c",
+      "affectedBlueprintIds": [],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "iam",
       "title": "AWS IAM",
       "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html",
@@ -426,7 +458,7 @@
       "url": "https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture",
       "tier": "service",
       "detectedAt": "2026-12-21T19:50:24.177Z",
-      "currentHash": "02595521fd3302cac9956b5eb2884eb6ef4422b90df03c2a4bc0434e80a97a27",
+      "currentHash": "e0a8522fea6e8a9c8244b6231bf65f1845915f607921060b2bc7a5afaca07f75",
       "affectedBlueprintIds": [
         "aif-d2-020",
         "aif-d2-cur-mcp-components",
@@ -506,8 +538,8 @@
       "title": "Disponibilidade regional de modelos Bedrock",
       "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html",
       "tier": "service",
-      "detectedAt": "2026-12-05T18:48:06.322Z",
-      "currentHash": "9d72b535ef541449f05e9232089090c0f78784cd1f719f866653a203a25ad6b8",
+      "detectedAt": "2026-12-22T17:34:50.630Z",
+      "currentHash": "6044d9c3e6b3d447d31bd6347fc77d474e322671900fce98904af02d89fafcce",
       "affectedBlueprintIds": [
         "aif-d3-001",
         "aif-d2-cur-bedrock-model-feature-check",
@@ -528,8 +560,8 @@
       "title": "Prompt caching: elegibilidade, leitura e escrita",
       "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-caching.html",
       "tier": "service",
-      "detectedAt": "2026-12-02T08:02:00.353Z",
-      "currentHash": "176cd89e5da36d4a263c13712ac32b0ed1f97aad6720c0aeecbbbaba184d0f30",
+      "detectedAt": "2026-12-22T17:34:50.630Z",
+      "currentHash": "6e07ff355f0b76261b68111a851d77c78d484bfd88feebb8fb2b1b72e330d5b3",
       "affectedBlueprintIds": [
         "aif-d2-133",
         "aif-d3-012",
