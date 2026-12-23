@@ -1,6 +1,19 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **26**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **27**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+
+## Referências de resposta, sessão e trajetória na avaliação de agentes
+
+- Fonte: https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/ground-truth-evaluations.html
+- Detectada em: 2026-12-23T17:23:48.627Z
+- Questões afetadas: aif-d3-cur-agent-session-goal, aif-d3-cur-agent-valid-trajectories, aif-d3-cur-agent-retry-side-effect, aif-d3-cur-trajectory-name-limit, aif-d3-cur-agent-online-reference, aif-d3-cur-agent-trace-coverage, aif-d3-cur-ignored-reference-field
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
 ## AgentCore Identity: vault, escopo e verificação
 

@@ -1,7 +1,31 @@
 {
   "version": "2026.11.29-aif.1",
-  "generatedAt": "2026-12-22T17:34:51.652Z",
+  "generatedAt": "2026-12-23T17:23:49.394Z",
   "pendingChanges": [
+    {
+      "sourceId": "agent-evaluation-reference",
+      "title": "Referências de resposta, sessão e trajetória na avaliação de agentes",
+      "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/ground-truth-evaluations.html",
+      "tier": "service",
+      "detectedAt": "2026-12-23T17:23:48.627Z",
+      "currentHash": "f2fed7cdca72caf0ef3dc298053f12c809dc89420e44e91500b6db360904c7bf",
+      "affectedBlueprintIds": [
+        "aif-d3-cur-agent-session-goal",
+        "aif-d3-cur-agent-valid-trajectories",
+        "aif-d3-cur-agent-retry-side-effect",
+        "aif-d3-cur-trajectory-name-limit",
+        "aif-d3-cur-agent-online-reference",
+        "aif-d3-cur-agent-trace-coverage",
+        "aif-d3-cur-ignored-reference-field"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
     {
       "sourceId": "agent-identity-features",
       "title": "AgentCore Identity: vault, escopo e verificação",
