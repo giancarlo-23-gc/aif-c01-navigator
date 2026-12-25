@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **27**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **28**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## Referências de resposta, sessão e trajetória na avaliação de agentes
 
@@ -33,6 +33,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy-permissions.html
 - Detectada em: 2026-12-02T08:02:00.353Z
 - Questões afetadas: aif-d5-cur-gateway-role-separation
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Escopo e avaliação de Policy no Gateway
+
+- Fonte: https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/use-gateway-with-policy.html
+- Detectada em: 2026-12-25T17:15:30.443Z
+- Questões afetadas: aif-d5-cur-policy-log-only, aif-d5-cur-listed-not-authorized, aif-d5-cur-policy-operation-boundary, aif-d5-cur-parameter-authorization, aif-d5-cur-cross-field-validation
 
 Checklist:
 

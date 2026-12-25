@@ -1,6 +1,6 @@
 {
   "version": "2026.11.29-aif.1",
-  "generatedAt": "2026-12-24T17:18:01.161Z",
+  "generatedAt": "2026-12-25T17:15:31.508Z",
   "pendingChanges": [
     {
       "sourceId": "agent-evaluation-reference",
@@ -56,6 +56,28 @@
       "currentHash": "cd9431187b3fa4be407d072ac0eec4af6838a90ae25843743a1c23a8c43c6a9b",
       "affectedBlueprintIds": [
         "aif-d5-cur-gateway-role-separation"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo AIF-C01.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "agent-policy-usage",
+      "title": "Escopo e avaliação de Policy no Gateway",
+      "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/use-gateway-with-policy.html",
+      "tier": "service",
+      "detectedAt": "2026-12-25T17:15:30.443Z",
+      "currentHash": "67c28e02bad9ce66e223eee8e7ccc18fa97f5dcdccd86343835c7bc837dae338",
+      "affectedBlueprintIds": [
+        "aif-d5-cur-policy-log-only",
+        "aif-d5-cur-listed-not-authorized",
+        "aif-d5-cur-policy-operation-boundary",
+        "aif-d5-cur-parameter-authorization",
+        "aif-d5-cur-cross-field-validation"
       ],
       "status": "pending",
       "requiredActions": [
